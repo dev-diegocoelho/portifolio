@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Portifólio</title>
+</head>
+
+<body>
+    <div class="folder-container">
+        <!-- Abas (Inputs invisíveis para controle) -->
+        <input type="radio" name='folder-tab' id="tab0" checked>
+        <input type="radio" name="folder-tab" id="tab1">
+        <input type="radio" name="folder-tab" id="tab2">
+        <input type="radio" name="folder-tab" id="tab3">
+
+        <!-- Labels que funcionam como as abas físicas da imagem -->
+        <div class="tabs-lateral">
+            <label for="tab1" class="tab-label">SOBRE</label>
+            <label for="tab2" class="tab-label">PROJETOS</label>
+            <label for="tab3" class="tab-label">CONTATO</label>
+        </div>
+
+        <!-- Corpo da Pasta -->
+        <div class="folder-body">
+            <div class="content section0">
+                <img class="logo" src="./images/top-secret2.png" alt="arquivo secreto">
+                <img class="persona" src="./images/persona.JPG" alt="imagem de perfil">
+            </div>
+            <div class="content section1">
+                <h2>Sobre Mim</h2>
+                <p>Histórico e qualificações do arquivo pessoal.</p>
+            </div>
+            <div class="content section2">
+                <h2>Meus Projetos</h2>
+                <p>Aqui ficam as fichas dos seus trabalhos...</p>
+            </div>
+            <div class="content section3">
+                <h2>Contato</h2>
+                <p>Formas de acessar este registro.</p>
+            </div>
+        </div>
+    </div>
+    
+</body>
+<script src="./js/index.js"></script>
+</html>

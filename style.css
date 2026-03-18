@@ -1,0 +1,104 @@
+body {
+    background: #ffffff;
+    font-family: 'Courier New', monospace;
+}
+
+.folder-container {
+    position: relative;
+    width: 600px;
+    margin: 50px auto;
+}
+
+/* O corpo principal da pasta amarela */
+.folder-body {
+    background: #ffcc66;
+    /* Amarelo da imagem */
+    min-height: 400px;
+    border-radius: 15px 0 15px 15px;
+    padding: 30px;
+    box-shadow: 10px 15px 25px rgba(0, 0, 0, 0.2);
+    position: relative;
+    z-index: 2;
+}
+
+.logo {
+    max-width: 40%;
+    top: 0;
+    left: 30%;
+    position: absolute;
+}
+
+.persona {
+    max-width: 40%;
+    bottom: 10%;
+    left: 30%;
+    position: absolute;
+    margin-bottom: 0px;
+    border-radius: 5px;
+
+}
+
+/* Estilizando as abas laterais */
+.tabs-lateral {
+    position: absolute;
+    right: -80px;
+    /* Coloca as abas para fora na direita */
+    top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.tab-label {
+    background: #e6b85c;
+    /* Tom mais escuro para as abas de trás */
+    padding: 15px 10px;
+    width: 80px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 0 10px 10px 0;
+    /* Arredonda só o lado direito */
+    transition: 0.3s;
+}
+
+/* Lógica de clique (Troca de aba) */
+input[type="radio"] {
+    display: none;
+}
+
+#tab0:checked~.folder-body .section0,
+#tab1:checked~.folder-body .section1,
+#tab2:checked~.folder-body .section2,
+#tab3:checked~.folder-body .section3 {
+    display: block;
+
+}
+
+.content {
+    display: none;
+
+}
+
+/* Destaque na aba selecionada */
+#tab1:checked~.tabs-lateral label[for="tab1"],
+#tab2:checked~.tabs-lateral label[for="tab2"],
+#tab3:checked~.tabs-lateral label[for="tab3"] {
+    background: #ffcc66;
+    /* Mesma cor da pasta ativa */
+    transform: translateX(10px);
+    /* Efeito de "puxar" a aba */
+}
+
+#tab1:checked~.folder-body .section1,
+#tab2:checked~.folder-body .section2,
+#tab3:checked~.folder-body .section3 {
+    background: #ffffff;
+    width: 560px;
+    height: 380px;
+    box-sizing: border-box;
+    box-shadow: 0px 0px 10px 5px   rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+
+}
